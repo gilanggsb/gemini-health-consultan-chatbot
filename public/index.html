@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SehatMate - Health Consultant Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-one" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape-two" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Evidence-Based Health Assistant</p>
+        <h1>SehatMate Consultant</h1>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span id="theme-toggle-label">Dark Mode</span>
+      </button>
+    </header>
+
+    <main class="app-layout">
+      <section class="chat-panel" aria-label="Chat panel">
+        <div id="chat-box" class="chat-box" aria-live="polite"></div>
+
+        <div class="suggestion-block">
+          <p class="suggestion-title">Next Suggestion</p>
+          <div id="next-suggestions" class="suggestion-list"></div>
+        </div>
+
+        <form id="chat-form" class="chat-form" autocomplete="off">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Tanyakan gejala, pencegahan, gizi, atau info kesehatan..."
+            maxlength="1500"
+            required
+          />
+          <button type="submit">Kirim</button>
+        </form>
+      </section>
+
+      <aside class="side-panel" aria-label="Panduan penggunaan">
+        <h2>Contoh Pertanyaan Cepat</h2>
+        <div id="quick-prompts" class="quick-prompts"></div>
+        <div class="panel-note">
+          <h3>Catatan Keamanan</h3>
+          <p>
+            Chatbot ini untuk edukasi. Jika gejala berat atau memburuk,
+            segera cari pertolongan medis darurat setempat.
+          </p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
