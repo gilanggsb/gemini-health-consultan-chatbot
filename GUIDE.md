@@ -1,4 +1,4 @@
-# Guide - Gemini Health Consultant Chatbot
+# Guide - SehatMate Consultant
 
 ## Project Context
 This repository is the **final project** of **Hacktiv8 - Maju Bareng AI**.

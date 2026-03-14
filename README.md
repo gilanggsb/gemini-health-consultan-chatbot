@@ -1,4 +1,4 @@
-# Gemini Health Consultant Chatbot API
+# SehatMate Consultant API
 
 This repository is the **final project** of **Hacktiv8 - Maju Bareng AI**.
 
