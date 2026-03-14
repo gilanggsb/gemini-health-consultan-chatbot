@@ -490,7 +490,7 @@
     function addWelcomeMessage() {
       const welcome = {
         answer:
-          "## Halo, saya SehatMate\nSaya bantu edukasi kesehatan berbasis sumber tepercaya. Tanyakan gejala, pencegahan, nutrisi, atau gaya hidup sehat.",
+          "## Halo, saya SehatMate Consultant\nSaya bantu edukasi kesehatan berbasis sumber tepercaya. Tanyakan gejala, pencegahan, nutrisi, atau gaya hidup sehat.",
         sources: [],
         safetyFlags: [],
         disclaimer:
